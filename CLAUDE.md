@@ -43,9 +43,10 @@ Project context for any Claude session working in this repository. Read this fir
 > `/community` `#values` ("Seek Your Treasure", `.section--dollars`) is the /faq idea with "$": faint italic
 > dollar signs that straighten, grow and warm to ember (amber at the centre) near the cursor or a finger;
 > still frame under reduced motion.
-> Home `#tickets` ("Choose how you're coming.") dropped its blurred ember radial glow for plain black
-> with a canvas of small embers drifting up on their own (no cursor; works on phones; still frame
-> under reduced motion).
+> Home `#tickets`: **2026-11-28** the rising-embers canvas was removed (Jesse: too busy) and the
+> section toned down to bone/white; the VIP button is its only ember. The embers code in `site.js`
+> now finds no canvas and exits. Ticket cards carry a value stack (`.tier__worth` amounts; GA groups
+> its three in-person lines under one `$497` with a `.tier__brace` bracket).
 > **2026-10-28 (design pass):** home `#tickets` on phones (<=900px) is now a swipeable scroll-snap
 > row of tiers, General Admission first (was VIP first, stacked); "Coming as a group" / "About
 > sales" are collapsed `<details>`; the Ticket Tailor iframe sits in a bone frame; the checkout
