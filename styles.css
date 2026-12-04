@@ -2746,3 +2746,16 @@ details.tickets__note > p + p { margin-top: 0.6rem; }
 .skip-link:focus { transform: none; }
 main:focus { outline: none; }
 .signup__btn { margin-top: 1rem; }
+
+/* "Coming on your own?" (home, after the founder note) */
+.alone { background: var(--ink); border-top: 1px solid var(--line-soft); }
+.alone__inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.alone__story > p:not(.eyebrow) { margin-top: 1.1rem; color: var(--text-dim); line-height: 1.7; max-width: 52ch; }
+.alone__label { font-family: var(--display); font-size: 1.5rem; line-height: 1.25; color: var(--paper); }
+.alone__list { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.alone__list li { position: relative; padding: 0.8rem 0 0.8rem 1.5rem; border-top: 1px solid var(--line-soft); color: var(--text-dim); line-height: 1.55; }
+.alone__list li::before { content: ""; position: absolute; left: 0; top: 1.35rem; width: 6px; height: 6px; border-radius: 50%; background: var(--ember); }
+.alone__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.75rem; }
+@media (max-width: 860px) {
+  .alone__inner { grid-template-columns: 1fr; }
+}
