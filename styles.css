@@ -2759,3 +2759,77 @@ main:focus { outline: none; }
 @media (max-width: 860px) {
   .alone__inner { grid-template-columns: 1fr; }
 }
+
+/* ---------- 2027 speakers (home #lineup > #speakers), added 2026-12-08 ----------
+   One card per confirmed speaker. Sits inside the bone #lineup section, so
+   --white / --text / --accent are already remapped dark. */
+.spk27 {
+  margin-top: clamp(3rem, 7vh, 4.5rem);
+  padding-top: clamp(2.5rem, 6vh, 3.5rem);
+  border-top: 1px solid var(--line-soft);
+  scroll-margin-top: 90px;
+}
+.spk27__head { max-width: 60ch; margin-bottom: clamp(1.75rem, 4vh, 2.5rem); }
+.spk27__title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--white);
+  margin-top: 0.6rem;
+}
+.spk27__intro { color: var(--text-dim); font-size: 1.05rem; line-height: 1.5; margin-top: 0.6rem; }
+.spk27__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.spk27-card {
+  background: #fbf9f5;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(1.4rem, 3vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+}
+.spk27-card__top { display: flex; align-items: center; gap: 1rem; }
+.spk27-card__photo {
+  flex: 0 0 84px;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-soft);
+  object-fit: cover;
+}
+.spk27-card__tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.spk27-card__name {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  color: var(--white);
+  margin-top: 0.2rem;
+}
+.spk27-card__who { color: var(--text-dim); font-size: 0.98rem; line-height: 1.4; margin-top: 0.15rem; }
+.spk27-card__bio { color: var(--text); font-size: 1rem; line-height: 1.6; margin-top: 1.1rem; }
+.spk27-card__facts { margin: auto 0 0; padding-top: 1.1rem; }
+.spk27-card__row { border-top: 1px solid var(--line-soft); padding-top: 0.8rem; }
+.spk27-card__row dt { font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+.spk27-card__row dd { margin: 0.15rem 0 0; color: var(--text); font-size: 0.98rem; line-height: 1.5; }
+.spk27-card--more {
+  background: transparent;
+  border-style: dashed;
+  justify-content: center;
+}
+.spk27-card--more p { color: var(--text-dim); line-height: 1.5; margin-top: 0.5rem; }
+.spk27-card--more .spk27-card__tag { color: var(--accent); margin-top: 0; }
+.spk27-card--more .textlink { align-self: flex-start; margin-top: 0.9rem; }

@@ -56,6 +56,13 @@ Project context for any Claude session working in this repository. Read this fir
 > home footer uses a plain "Subscribe on Substack" button instead of a second embed; every page has
 > a skip link and `<main id="main">`; nav/footer logos use `logo-white-128.png`; `/2026` speakers
 > are a centered flex grid (6 per row at desktop).
+> **2026-12-08: first 2027 speakers live (pending push).** Home `#lineup` now holds `#speakers` (`.spk27`
+> cards, CSS at the end of `styles.css`): Andrew Daye, Dan Goldfield, David Morin, Nathalie Agnes, Taylin
+> Simmonds, plus a dashed "More to come" card. Bios were drafted from the 2026 talks and calls; replace them
+> with each speaker's own speaker-form answers (Eden form `fpcs-2027-speaker-form`) when they arrive. Photos:
+> `andrew-daye-web.jpg`, `dan-goldfield-2027-web.jpg` (new 2027 headshot; the 2026 one stays for /2026).
+> Same day: home "Where do I stay?" FAQ and /faq "Can I split the cost of a room?" (UFV rooms on the same
+> property, good price, details early 2027; Alliance members split costs).
 > Sections below this note describe earlier eras.
 
 > **⚠️ As of 2026-10-01, `index.html` is a ticket-sale page for the 2027 summit, not a
