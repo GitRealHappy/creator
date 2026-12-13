@@ -195,8 +195,6 @@ The Sprint consists of six pillars:
 ├── CNAME                   Custom domain for GitHub Pages: www.thelivinginternet.com
 ├── CLAUDE.md               This file
 ├── LAUNCH.md               Step-by-step go-live checklist (deploy, paywall, waitlist, DNS)
-├── redrock/                Red Rock Rendezvous invitation page: ENCRYPTED BUILD OUTPUT from
-│                          /websites/redrock (see the /redrock section at the end). Don't hand-edit.
 ├── last-call/              Redirect-only page (added 2026-09-14): /last-call sends visitors
 │   └── index.html          to Ticket Tailor event 2398103 via JS location.replace + meta
 │                          refresh (GitHub Pages has no server-side redirects). noindex.
@@ -528,23 +526,9 @@ model exists.
 
 ---
 
-## /redrock — The Arizona Mastermind invitation page (added 2026-10-06)
+## /redrock (removed 2026-12-13)
 
-Invitation page for a ten-seat mastermind in Sedona, Jan 21–24, 2027, served at
-`www.thelivinginternet.com/redrock/`. Renamed from "Red Rock Rendezvous" and **opened up (no password)
-on 2026-11-10**: the page is now plain HTML anyone with the link can read; only Nick's comp card is
-still encrypted.
-
-**`redrock/` in this repo is build output — never edit it by hand.** The readable source lives
-outside this repo in `/websites/redrock/`, which has its own **`CLAUDE.md` with the full guide**
-(workflow, URL parameters and invite links, event facts, page map, design tokens, open items).
-Read that file before working on this page.
-
-Short version:
-1. Edit `/websites/redrock/` (index.html, styles.css, script.js, lock-template.html).
-2. From `/websites`: `node redrock/build.mjs` (or `--watch` to rebuild on save). It drops the
-   page body into `page-template.html` and writes `livinginternet/redrock/`.
-3. From here: `git add redrock && git commit -m "…" && git push` (confirm with Jesse first).
-
-Everything in `redrock/` is public now (only the comp card is encrypted). Keep guest names and
-private notes out of all of it. noindex/nofollow.
+The Arizona Mastermind invitation page was taken down because the event was cancelled
+(Jesse, 2026-12-13). `redrock/` is deleted from this repo, so `/redrock/` now returns 404. The
+readable source still lives outside the repo in `/websites/redrock/` (with its build script)
+if it is ever needed again; rebuilding writes a fresh `redrock/` folder here.
