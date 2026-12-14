@@ -967,12 +967,11 @@
 })();
 
 
-/* ---------- Speaker bios: open on wider screens, collapsed on phones ---------- */
+/* ---------- Speaker bios: folded on every screen size (2026-12-14) ---------- */
 (function () {
   const bios = document.querySelectorAll('.spk27-card__more');
   if (!bios.length) return;
   const wide = window.matchMedia('(min-width: 861px)');
-  function sync() { bios.forEach(function (d) { d.open = wide.matches; }); }
-  sync();
-  if (wide.addEventListener) wide.addEventListener('change', sync);
+  // Bios stay folded everywhere; "Read bio" opens one. (Was: open at >=861px.)
+  void wide;
 })();

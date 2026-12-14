@@ -35,7 +35,8 @@
   --accent-faint: rgba(255, 106, 43, 0.10);  /* gradient fill stops */
 
   /* Type */
-  --display:  "EB Garamond", Garamond, Georgia, "Times New Roman", serif;
+  --display:  "Montserrat", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --serif:    "EB Garamond", Garamond, Georgia, "Times New Roman", serif;
   --sans:     "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --wordmark: "Montserrat", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 
@@ -2866,3 +2867,60 @@ main:focus { outline: none; }
 .spk27-card__more > summary::after { content: " +"; color: var(--accent); }
 .spk27-card__more[open] > summary::after { content: " \2212"; }
 @media (min-width: 861px) { .spk27-card__more > summary { display: none; } }
+
+/* ---------- Type + speaker-card refresh (2026-12-14) ----------
+   --display is now Montserrat (was EB Garamond): extra-bold, tight headings,
+   widely spaced caps labels. EB Garamond stays loaded only for the /faq and
+   /community canvas glyphs (site.js). Speaker cards lead with a large photo
+   (speakers/<name>-720.jpg), sit on white with a soft shadow, and keep bios
+   folded on every screen size. */
+.hero__title, .section-title, .member-band__title, .final__title, .page-hero__title,
+.spk27__title, .signup__title, .faq-group__title, .format__title, .theme__title,
+.outcomes__list strong, .alone__label, .card__title, .option__title, .value__name,
+.whisper__title, .modal__title, .founder__name, .spk27-card__name {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.hero__title { line-height: 1.02; }
+.section-title, .spk27__title, .member-band__title, .final__title, .page-hero__title { line-height: 1.08; }
+.stat__num, .tier__price, .price-big, .ticket-tier__price, .schedule__date, .milestone__when, .quote__avatar {
+  font-weight: 700; letter-spacing: -0.02em;
+}
+.quote__text, .story__lead { font-weight: 400; letter-spacing: -0.005em; }
+.hero__title em, .section-title em, .page-hero__title em, .final__title em { font-style: normal; color: var(--accent); }
+.eyebrow, .spk27-card__tag, .tier__flag, .signup__eyebrow {
+  font-family: var(--display);
+  font-weight: 500;
+  letter-spacing: 0.32em;
+}
+
+/* Speaker cards: photo first, white card with depth, bios folded */
+.spk27__grid { gap: clamp(1.25rem, 2.4vw, 2rem); }
+.spk27-card {
+  background: #fff;
+  border: none;
+  border-radius: 18px;
+  padding: 0 0 clamp(1.2rem, 2.4vw, 1.5rem);
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(20, 14, 8, 0.05), 0 12px 32px -12px rgba(20, 14, 8, 0.18);
+}
+.spk27-card__top { flex-direction: column; align-items: stretch; gap: 0; }
+.spk27-card__top > div { padding: 1.15rem clamp(1.2rem, 2.4vw, 1.5rem) 0; }
+.spk27-card__photo {
+  flex: none;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+  border: none;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.spk27-card__name { font-size: 1.45rem; margin-top: 0.35rem; }
+.spk27-card__who { font-size: 0.95rem; }
+.spk27-card__more, .spk27-card__facts { padding-inline: clamp(1.2rem, 2.4vw, 1.5rem); }
+.spk27-card__facts { padding-top: 0.6rem; }
+.spk27-card__row { border-top-color: var(--line-soft); }
+.spk27-card__more > summary { display: block !important; margin-top: 0.85rem; }
+.spk27-card__bio { font-size: 0.97rem; line-height: 1.65; margin-top: 0.6rem; }
+.spk27-card--more { background: transparent; box-shadow: none; border: 1px dashed var(--line); padding: clamp(1.4rem, 3vw, 1.75rem); }

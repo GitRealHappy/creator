@@ -73,6 +73,15 @@ Project context for any Claude session working in this repository. Read this fir
 > collapsed on phones, opened by `site.js` at >=861px. Live deploys sometimes publish unchanged files
 > as 0 bytes (GitHub artifact glitch); fix with an empty "Retry Pages deploy" commit (no admin rights
 > to re-run the workflow).
+> **2026-12-14: type + speaker-card refresh (Jesse).** Headings switched from EB Garamond to
+> **Montserrat** 800 with tight tracking (`--display`; inspired by Dan Koe's site, Montserrat
+> chosen because it was already loaded for the wordmark). Eyebrows/tags are widely spaced
+> Montserrat caps. EB Garamond is still loaded only for the `/faq` and `/community` canvas glyphs
+> (`--serif` token). Speaker cards: large 4:3 photo on top (`speakers/<name>-720.jpg`, made from
+> the originals), white card with soft shadow, bios folded behind "Read bio" on every screen
+> size. CSS is the "Type + speaker-card refresh" block at the end of `styles.css`. Paul Musso
+> added 2026-12-14; Andrew's and Zach's cards use their own speaker-form words; Dan Koe's bio
+> names his books, the Future/Proof newsletter and follower counts (1.2M X, 1.7M Instagram, per Jesse).
 > Sections below this note describe earlier eras.
 
 > **⚠️ As of 2026-10-01, `index.html` is a ticket-sale page for the 2027 summit, not a
@@ -144,7 +153,7 @@ The Sprint consists of six pillars:
 **Theme:** dark mode, black and white, warm-editorial. Mostly pure black backgrounds with warm-white text.
 
 **Type:**
-- Display / headings: **EB Garamond** (classic serif; swapped from Fraunces 2026-10-04 because Jesse disliked Fraunces' quirky letterforms). Set once via the `--display` token. Garamond runs small at a given size, so small display text (founder name, schedule dates) is sized up.
+- Display / headings: **Montserrat 800** since 2026-12-14 (was **EB Garamond**, a classic serif; swapped from Fraunces 2026-10-04 because Jesse disliked Fraunces' quirky letterforms). Set once via the `--display` token. Garamond runs small at a given size, so small display text (founder name, schedule dates) is sized up.
 - Body / UI: **Inter**.
 - Wordmark ("The Living Internet Alliance"): **Montserrat, Bold (700), always.** Hard rule. Has its own `--wordmark` CSS variable.
 
