@@ -2763,12 +2763,7 @@ main:focus { outline: none; }
 /* ---------- 2027 speakers (home #lineup > #speakers), added 2026-12-08 ----------
    One card per confirmed speaker. Sits inside the bone #lineup section, so
    --white / --text / --accent are already remapped dark. */
-.spk27 {
-  margin-top: clamp(3rem, 7vh, 4.5rem);
-  padding-top: clamp(2.5rem, 6vh, 3.5rem);
-  border-top: 1px solid var(--line-soft);
-  scroll-margin-top: 90px;
-}
+.spk27 { scroll-margin-top: 90px; }
 .spk27__head { max-width: 60ch; margin-bottom: clamp(1.75rem, 4vh, 2.5rem); }
 .spk27__title {
   font-family: var(--display);
@@ -2833,3 +2828,41 @@ main:focus { outline: none; }
 .spk27-card--more p { color: var(--text-dim); line-height: 1.5; margin-top: 0.5rem; }
 .spk27-card--more .spk27-card__tag { color: var(--accent); margin-top: 0; }
 .spk27-card--more .textlink { align-self: flex-start; margin-top: 0.9rem; }
+
+
+/* ---------- Conversion pass (2026-12-13) ----------
+   Hero names + deadline, "What you'll leave with", ticket deadline/tax lines,
+   ROI quote beside the tiers, and speaker bios that collapse on phones
+   (site.js opens them on wider screens). Existing tokens only. */
+.hero__with { font-size: 0.98rem; color: var(--text-dim); max-width: 46ch; }
+.hero__with a { color: var(--text); font-weight: 600; border-bottom: 1px solid var(--line); }
+.hero__with a:hover { border-color: var(--accent); }
+.hero__ends { display: block; color: var(--ember-hi); font-weight: 600; margin-bottom: 0.15rem; }
+
+.outcomes { margin: 0 0 clamp(2rem, 5vh, 3rem); }
+.outcomes__label {
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 0.9rem;
+}
+.outcomes__list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2.25rem);
+}
+.outcomes__list li { color: var(--text-dim); line-height: 1.55; border-top: 1px solid var(--line); padding-top: 0.9rem; }
+.outcomes__list strong { display: block; color: var(--white); font-family: var(--display); font-weight: 500; font-size: 1.3rem; line-height: 1.2; margin-bottom: 0.3rem; }
+@media (max-width: 760px) { .outcomes__list { grid-template-columns: 1fr; } }
+
+.member-band__deadline { margin-top: 0.9rem; font-size: 1rem; line-height: 1.55; color: var(--text-dim); }
+.member-band__deadline strong { color: var(--ember-hi); font-weight: 600; }
+.member-band__tax { margin-top: 0.4rem; font-size: 0.88rem; color: var(--text-faint); }
+
+.tickets__quote { width: 100%; max-width: 760px; margin: 0 auto; }
+
+.spk27-card__more > summary {
+  margin-top: 0.9rem; cursor: pointer; list-style: none;
+  font-weight: 600; font-size: 0.95rem; color: var(--white);
+}
+.spk27-card__more > summary::-webkit-details-marker { display: none; }
+.spk27-card__more > summary::after { content: " +"; color: var(--accent); }
+.spk27-card__more[open] > summary::after { content: " \2212"; }
+@media (min-width: 861px) { .spk27-card__more > summary { display: none; } }

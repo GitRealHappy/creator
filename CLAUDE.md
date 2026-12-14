@@ -63,6 +63,16 @@ Project context for any Claude session working in this repository. Read this fir
 > `andrew-daye-web.jpg`, `dan-goldfield-2027-web.jpg` (new 2027 headshot; the 2026 one stays for /2026).
 > Same day: home "Where do I stay?" FAQ and /faq "Can I split the cost of a room?" (UFV rooms on the same
 > property, good price, details early 2027; Alliance members split costs).
+> **2026-12-13: conversion pass.** Home order is now hero, proof strip, `#about` (with a DRAFT
+> "What you'll leave with" trio for Jesse to edit), founder note, `#lineup` (now just the speakers;
+> the milestones list and Substack embed were removed), `#tickets`, `#questions`, `#alone`, `#felt`,
+> `#alliance`, close. Hero names Dan Koe et al. and leads the price line with the deadline
+> (`.hero__ends`); `#tickets` has `.member-band__deadline` lines (edit with prices) and a GST note
+> (Ticket Tailor adds 5% GST, exclusive). VIP card leads with the speaker dinner; Dan Goldfield's ROI
+> quote moved from `#felt` to beside the tiers. Speaker bios sit in `<details class="spk27-card__more">`:
+> collapsed on phones, opened by `site.js` at >=861px. Live deploys sometimes publish unchanged files
+> as 0 bytes (GitHub artifact glitch); fix with an empty "Retry Pages deploy" commit (no admin rights
+> to re-run the workflow).
 > Sections below this note describe earlier eras.
 
 > **⚠️ As of 2026-10-01, `index.html` is a ticket-sale page for the 2027 summit, not a
